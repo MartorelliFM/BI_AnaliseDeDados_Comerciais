@@ -9,12 +9,13 @@ Neste projeto vamos trabalhar em um dos muitos processos de uma área comercial 
 ![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
 
-Dashboard executivo interativo desenvolvido no **Microsoft Power BI** a partir da base `Dados_Comerciais.xlsx`, focado na análise de desempenho comercial, faturamento por segmento, fabricante e categoria, e geração automatizada de insights executivos.
+Dashboard executivo interativo desenvolvido no **Microsoft Power BI** a partir da base `Dados_Comerciais.xlsx`, focado na análise de desempenho comercial, faturamento por segmento, fabricante e categoria, geração automatizada de insights e diagnóstico de influenciadores de venda com recursos nativos de Inteligência Artificial.
 
 ---
 
 ## 💡 Principais Insights de Negócio
-- **Dominância do Segmento Doméstico:** O segmento **Doméstico** concentra **71,47%** do faturamento total (**256,8 Mil**), seguido por **Corporativo** com **25,03%** (**89,95 Mil**) e **Industrial** com **3,49%** (**12,56 Mil**).
+- **Dominância do Segmento Doméstico no Volume Total:** O segmento **Doméstico** concentra **71,47%** do faturamento acumulado (**256,8 Mil**), seguido por **Corporativo** com **25,03%** (**89,95 Mil**) e **Industrial** com **3,49%** (**12,56 Mil**).
+- **Fatores que Elevam o Ticket Médio (`ValorVenda`):** O modelo de *Principais Influenciadores* aponta que o fator de maior impacto para aumentar a média de `ValorVenda` ocorre quando o **Segmento é Corporativo** (elevando a média em **+1,55 Mil** e superando **2.200** frente à média de **647,49** dos demais segmentos), seguido pela categoria **Celulares** (incremento médio de **+1,46 Mil**).
 - **Liderança por Fabricante:** Entre os **12 fabricantes** analisados, a **Brastemp** lidera com **92.786,30** (**25,82%** do faturamento total — **1.286,94%** acima da **Electrolux**, que registrou **6.690,02**), seguida por **Samsung** (**83 Mil**), **Consul** (**59 Mil**) e **Motorola** (**35 Mil**).
 - **Concentração por Categoria:** **Eletrodomésticos** responde pela maior fatia de receita com **193,32 Mil**, seguidos por **Celulares** (**98,60 Mil**), **Eletrônicos** (**48,33 Mil**) e **Eletroportáteis** (**19,06 Mil**).
 
@@ -33,6 +34,13 @@ Visão executiva dedicada à análise de faturamento e geração dinâmica de in
 - **Total Valor de Venda por Fabricante (Gráfico de Colunas):** Ranking dos 12 fabricantes, destacando o top 4 (**Brastemp**: 93 Mil, **Samsung**: 83 Mil, **Consul**: 59 Mil e **Motorola**: 35 Mil) até **Electrolux** (7 Mil).
 - **Total Valor de Venda por Categoria (Gráfico de Funil):** Hierarquia de faturamento entre **Eletrodomésticos (193,32 Mil)**, **Celulares (98,60 Mil)**, **Eletrônicos (48,33 Mil)** e **Eletroportáteis (19,06 Mil)**.
 - **Narrativa Inteligente (*Smart Narrative*):** Resumo automático que destaca a liderança da **Brastemp** (**92.786,30** / **25,82%** do total) e a amplitude de faturamento entre os **12 fabricantes** (**6.690,02** a **92.786,30**).
+
+---
+
+### 3. Principais Influenciadores de Venda (`Analise de dados Comerciais - Principais Influenciadores`)
+Visão analítica baseada em aprendizado de máquina nativo do Power BI para identificar quais atributos mais impulsionam o crescimento do valor médio de venda:
+- **Principais Influenciadores (*Key Influencers*):** Analisa os fatores que levam o `ValorVenda` a **Aumentar**, destacando o **Segmento Corporativo** (impacto de **+1,55 Mil** na média, contra **647,49** de referência dos demais segmentos) e a categoria **Celulares** (impacto de **+1,46 Mil**).
+- **Comparativo de Médias por Segmento (Gráfico de Barras Integrado):** Contrasta visualmente a média de `ValorVenda` entre **Corporativo**, **Industrial** e **Doméstico** frente à linha de média global excluindo o fator selecionado.
 
 ---
 
