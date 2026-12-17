@@ -1,4 +1,4 @@
-# BI\_AnaliseDeDados\_Comerciais
+# BI_AnaliseDeDados_Comerciais
 
 Neste projeto vamos trabalhar em um dos muitos processos de uma área comercial e analisar a performance de vendas de uma empresa.
 
@@ -22,9 +22,23 @@ Dashboard executivo interativo desenvolvido no **Microsoft Power BI** a partir d
 
 ---
 
+## 🎨 Identidade Visual (Regra 60-30-10)
+
+Para garantir conforto visual em ambientes corporativos e destacar apenas o que importa, a paleta de cores foi definida seguindo a proporção **60-30-10**:
+
+| Proporção | Papel | Cor / Descrição | Hex |
+| :--- | :--- | :--- | :--- |
+| **60%** | Cor Dominante (Base) | Grafite Escuro (Fundo dos cartões e áreas de respiro) | `#1E1E1E` |
+| **30%** | Cor Secundária | Azul Corporativo Profundo (Fundo estrutural e divisão de seções) | `#151C2C` |
+| **10%** | Cor de Destaque (Acento) | Ciano Gelo (Badges, indicadores ativos e chamadas visuais) | `#38BDF8` |
+
+---
+
 ## 🖥️ Estrutura de Páginas do Dashboard
 
 ### 1. Índice (`Dashboard Comercial - Performance de Vendas`)
+![Índice e Navegação](Print%20das%20Telas/Pagina01%20-%20Indice.jpg)
+
 Página inicial de capa e menu interativo com botões de navegação direta (*Page Navigator*) para todas as visões analíticas do relatório:
 - **Narrativa Inteligente**
 - **Principais Influenciadores de Venda**
@@ -34,6 +48,8 @@ Página inicial de capa e menu interativo com botões de navegação direta (*Pa
 ---
 
 ### 2. Narrativa Inteligente (`Analise de dados Comerciais - Totais de Venda por Segmento, Fabricante e Categoria`)
+![Narrativa Inteligente](Print%20das%20Telas/Pagina02%20-%20Narrativa%20Inteligente.jpg)
+
 Visão executiva dedicada à análise de faturamento e geração dinâmica de insights automatizados em linguagem natural:
 - **Total Valor de Venda por Segmento (Gráfico de Pizza):** Distribuição proporcional da receita entre **Doméstico (256,8 Mil / 71,47%)**, **Corporativo (89,95 Mil / 25,03%)** e **Industrial (12,56 Mil / 3,49%)**.
 - **Total Valor de Venda por Fabricante (Gráfico de Colunas):** Ranking dos 12 fabricantes, destacando o top 4 (**Brastemp**: 93 Mil, **Samsung**: 83 Mil, **Consul**: 59 Mil e **Motorola**: 35 Mil) até **Electrolux** (7 Mil).
@@ -43,6 +59,8 @@ Visão executiva dedicada à análise de faturamento e geração dinâmica de in
 ---
 
 ### 3. Principais Influenciadores de Venda (`Analise de dados Comerciais - Principais Influenciadores`)
+![Principais Influenciadores de Venda](Print%20das%20Telas/Pagina03%20-%20Principais%20Influencias.jpg)
+
 Visão analítica baseada em aprendizado de máquina nativo do Power BI para identificar quais atributos impulsionam o crescimento do valor médio de venda:
 - **Principais Influenciadores (*Key Influencers*):** Analisa os fatores que levam o `ValorVenda` a **Aumentar**, destacando o **Segmento Corporativo** (impacto de **+1,55 Mil** na média, contra **647,49** de referência dos demais segmentos) e a categoria **Celulares** (impacto de **+1,46 Mil**).
 - **Comparativo de Médias por Segmento (Gráfico de Barras Integrado):** Contrasta visualmente a média de `ValorVenda` entre **Corporativo**, **Industrial** e **Doméstico** frente à linha de média global excluindo o fator selecionado.
@@ -50,13 +68,17 @@ Visão analítica baseada em aprendizado de máquina nativo do Power BI para ide
 ---
 
 ### 4. Faixas de Vendas por Categoria e Pontos de Venda (`Analise de dados Comerciais - Vendas por Categoria e Pontos de Venda`)
+![Faixas de Vendas por Categoria e Pontos de Venda](Print%20das%20Telas/Pagina04%20-%20Faixas%20de%20Vendas.jpg)
+
 Visão comparativa de ranking e fluxo de participação comercial entre as lojas por linha de produto:
 - **Total de Vendas por Categoria e Pontos de Venda (Gráfico de Faixas / *Ribbon Chart*):** Ordena os pontos de venda do maior para o menor faturamento dentro de cada categoria (*Eletrodomésticos*, *Celulares*, *Eletrônicos* e *Eletroportáteis*), conectando visualmente a alternância de posições entre as lojas.
-- **Guia de Leitura (Nota Executiva):** Quadro explicativo integrado ao painel ilustrando a interpretação do fluxo de ranking e a alternância da loja **SP8822** (**41 Mil** em Eletrodomésticos, **37 Mil** em Celulares, **7 Mil** em Eletrônicos e **3,3 Mil** em Eletroportáteis).
+- **Guia de Leitura (Nota Executiva):** Quadro explicativo integrado ao painel ilustrando a interpretação do fluxo de ranking e a alternância da loja **SP8822** (**41 Mil** em Eletrodomésticos, **37 Mil** em Celulares, **7 Mil** em Eletrônicos e **3,4 Mil** em Eletroportáteis).
 
 ---
 
 ### 5. Performance dos Vendedores Por Região (`Total Valor Venda por Estado e Vendedor`)
+![Performance dos Vendedores por Região](Print%20das%20Telas/Pagina05%20-%20Total%20Vendas%20Estado%20Vendedor.jpg)
+
 Visão geográfica dedicada ao acompanhamento regional da força de vendas:
 - **Total Valor Venda por Estado e Vendedor (Mapa de Bolhas/Pizza):** Exibe o volume faturado por estado com subdivisão proporcional por vendedor (**André Pereira**, **Artur Moreira** e **Josias Silva**), destacando a atuação comercial em **São Paulo** e **Rio de Janeiro**.
 
@@ -77,7 +99,19 @@ Visão geográfica dedicada ao acompanhamento regional da força de vendas:
 
 ## 📁 Estrutura do Repositório
 
-- `Dash_Comercial.pbix` — Arquivo principal do projeto no Power BI Desktop.
-- `Dados_Comerciais.xlsx` / `Dados_Comerciais.zip` — Base de dados utilizada na modelagem.
-- `MP2.pdf` / `O Que Representa a Area Comercial Para Uma Empresa.pdf` / `Quais Sao os Principais KPIs da Area Comercial.pdf` — Materiais de apoio e levantamento de KPIs comerciais.
-- `README.md` — Documentação técnica e analítica do projeto.
+```text
+├── Arquivos de Apoio/       # Materiais de apoio e levantamento de KPIs (MP2.pdf, etc.)
+├── Layout/                  # Imagens de fundo (backgrounds) utilizadas nas telas do Power BI
+├── Print das Telas/         # Capturas de tela das 5 páginas do dashboard finalizado
+│   ├── Pagina01 - Indice.jpg
+│   ├── Pagina02 - Narrativa Inteligente.jpg
+│   ├── Pagina03 - Principais Influencias.jpg
+│   ├── Pagina04 - Faixas de Vendas.jpg
+│   └── Pagina05 - Total Vendas Estado Vendedor.jpg
+├── .gitattributes
+├── Dados_Comerciais.xlsx    # Base de dados tratada utilizada na modelagem
+├── Dados_Comerciais.zip     # Arquivo compactado da base original
+├── Dash_Comercial.pbix      # Arquivo principal do projeto no Power BI Desktop
+├── LICENSE                  # Licença do projeto
+└── README.md                # Documentação técnica e analítica do projeto
+```
