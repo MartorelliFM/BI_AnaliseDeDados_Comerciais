@@ -37,7 +37,7 @@ Para garantir conforto visual em ambientes corporativos e destacar apenas o que 
 ## 🖥️ Estrutura de Páginas do Dashboard
 
 ### 1. Índice (`Dashboard Comercial - Performance de Vendas`)
-![Índice e Navegação](Print%20das%20Telas/Pagina01%20-%20Indice.jpg)
+![Índice e Navegação](Print%20das%20Telas/Pagina01%20-%20Indice.png)
 
 Página inicial de capa e menu interativo com botões de navegação direta (*Page Navigator*) para todas as visões analíticas do relatório:
 - **Narrativa Inteligente**
@@ -48,7 +48,7 @@ Página inicial de capa e menu interativo com botões de navegação direta (*Pa
 ---
 
 ### 2. Narrativa Inteligente (`Analise de dados Comerciais - Totais de Venda por Segmento, Fabricante e Categoria`)
-![Narrativa Inteligente](Print%20das%20Telas/Pagina02%20-%20Narrativa%20Inteligente.jpg)
+![Narrativa Inteligente](Print%20das%20Telas/Pagina02%20-%20Narrativa%20Inteligente.png)
 
 Visão executiva dedicada à análise de faturamento e geração dinâmica de insights automatizados em linguagem natural:
 - **Total Valor de Venda por Segmento (Gráfico de Pizza):** Distribuição proporcional da receita entre **Doméstico (256,8 Mil / 71,47%)**, **Corporativo (89,95 Mil / 25,03%)** e **Industrial (12,56 Mil / 3,49%)**.
@@ -59,7 +59,7 @@ Visão executiva dedicada à análise de faturamento e geração dinâmica de in
 ---
 
 ### 3. Principais Influenciadores de Venda (`Analise de dados Comerciais - Principais Influenciadores`)
-![Principais Influenciadores de Venda](Print%20das%20Telas/Pagina03%20-%20Principais%20Influencias.jpg)
+![Principais Influenciadores de Venda](Print%20das%20Telas/Pagina03%20-%20Principais%20Influencias.png)
 
 Visão analítica baseada em aprendizado de máquina nativo do Power BI para identificar quais atributos impulsionam o crescimento do valor médio de venda:
 - **Principais Influenciadores (*Key Influencers*):** Analisa os fatores que levam o `ValorVenda` a **Aumentar**, destacando o **Segmento Corporativo** (impacto de **+1,55 Mil** na média, contra **647,49** de referência dos demais segmentos) e a categoria **Celulares** (impacto de **+1,46 Mil**).
@@ -68,7 +68,7 @@ Visão analítica baseada em aprendizado de máquina nativo do Power BI para ide
 ---
 
 ### 4. Faixas de Vendas por Categoria e Pontos de Venda (`Analise de dados Comerciais - Vendas por Categoria e Pontos de Venda`)
-![Faixas de Vendas por Categoria e Pontos de Venda](Print%20das%20Telas/Pagina04%20-%20Faixas%20de%20Vendas.jpg)
+![Faixas de Vendas por Categoria e Pontos de Venda](Print%20das%20Telas/Pagina04%20-%20Faixas%20de%20Vendas.png)
 
 Visão comparativa de ranking e fluxo de participação comercial entre as lojas por linha de produto:
 - **Total de Vendas por Categoria e Pontos de Venda (Gráfico de Faixas / *Ribbon Chart*):** Ordena os pontos de venda do maior para o menor faturamento dentro de cada categoria (*Eletrodomésticos*, *Celulares*, *Eletrônicos* e *Eletroportáteis*), conectando visualmente a alternância de posições entre as lojas.
@@ -77,7 +77,7 @@ Visão comparativa de ranking e fluxo de participação comercial entre as lojas
 ---
 
 ### 5. Performance dos Vendedores Por Região (`Total Valor Venda por Estado e Vendedor`)
-![Performance dos Vendedores por Região](Print%20das%20Telas/Pagina05%20-%20Total%20Vendas%20Estado%20Vendedor.jpg)
+![Performance dos Vendedores por Região](Print%20das%20Telas/Pagina05%20-%20Total%20Vendas%20Estado%20Vendedor.png)
 
 Visão geográfica dedicada ao acompanhamento regional da força de vendas:
 - **Total Valor Venda por Estado e Vendedor (Mapa de Bolhas/Pizza):** Exibe o volume faturado por estado com subdivisão proporcional por vendedor (**André Pereira**, **Artur Moreira** e **Josias Silva**), destacando a atuação comercial em **São Paulo** e **Rio de Janeiro**.
